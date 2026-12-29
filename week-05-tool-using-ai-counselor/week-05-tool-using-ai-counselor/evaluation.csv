@@ -1,0 +1,11 @@
+test_case,actual_result,notes
+Read-only duration tool,PASS,
+Read-only prerequisites tool,PASS,
+Unknown action rejected,PASS,
+Unexpected argument rejected,PASS,
+Missing argument rejected,PASS,
+Question containing braces,PASS,
+Missing response field detected,PASS,
+Empty first-stage output fallback,PASS,
+Agent bounded to at most two calls,PASS,
+Unknown question fallback,PASS,
